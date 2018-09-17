@@ -14,6 +14,6 @@ Follow these steps to get everything up and running:
 * Run the command `bundle install` in the terminal
 * You'll need to create the database. To do so run `rake db:create && rake db:migrate` in the terminal
 * Launch the server by running the command `rails s`
-* In the browser of you choice, visit `http://localhost:3000/`
+* In the browser of your choice, visit `http://localhost:3000/`
 
 **Yay! You're all set up!!**
